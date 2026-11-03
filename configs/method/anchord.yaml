@@ -1,0 +1,23 @@
+defaults:
+  - base_method
+
+name: anchord
+tags:
+  - patchwise
+  - gaussian-smoothing
+
+anchord:
+  height: 720
+  width: 1280
+  patch_size: 64
+  huber_delta_slope: 0.01
+  huber_delta_unary: 0.002
+  mde_cost_weight: 2.5
+  sensor_cost_weight: 0.5
+  slope_cost_weight: 1.0
+  gaussian_sigma: 64.0
+
+anchord_no_patches: null
+global_affine: null
+sensor_inpainting: null
+depth_anything_v3_metric: null

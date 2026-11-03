@@ -1,0 +1,14 @@
+defaults:
+  - base_method
+
+name: depth-anything-v3-metric
+tags:
+  - baseline
+
+anchord: null
+anchord_no_patches: null
+global_affine: null
+sensor_inpainting: null
+depth_anything_v3_metric:
+  height: 720
+  width: 1280

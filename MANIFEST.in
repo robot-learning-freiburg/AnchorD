@@ -1,0 +1,16 @@
+include README.md pyproject.toml LICENSE CITATION.cff
+recursive-include docs *.md *.svg
+recursive-include src/anchord *.py
+prune tests
+prune configs
+prune research
+prune scripts
+prune examples
+exclude example.py
+prune data
+prune data_download
+prune outputs
+prune sprayd
+prune scannetpp
+prune depth_anything_v3
+global-exclude *.pyc

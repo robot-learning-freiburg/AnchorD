@@ -1,0 +1,16 @@
+defaults:
+  - base_method
+
+name: global-affine
+tags:
+  - baseline
+
+anchord: null
+anchord_no_patches: null
+global_affine:
+  height: 720
+  width: 1280
+  num_samples: 64
+
+sensor_inpainting: null
+depth_anything_v3_metric: null

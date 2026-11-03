@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anchord"
+version = "0.1.0"
+description = "AnchorD: Metric Grounding of Monocular Depth Using Factor Graphs"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy==1.26.4",
+    "jax==0.7.1",
+    "jax-dataclasses==1.6.3",
+    "opencv-python==4.11.0.86",
+    "tqdm==4.70.1",
+    "jaxls @ git+https://github.com/brentyi/jaxls.git@50a58be88c5ef74532f09e3f55268b4f02c490e3",
+]
+
+[project.optional-dependencies]
+rgb = [
+    "addict",
+    "depth-anything-3 @ git+https://github.com/ByteDance-Seed/Depth-Anything-3.git@10c00f31ea73211019a3095226d60627922bb9d9",
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+    "xformers==0.0.32.post2",
+]
+research = [
+    "scipy",
+    "matplotlib",
+    "pandas",
+    "open3d",
+    "hydra-core",
+    "omegaconf",
+    "python-dotenv",
+]
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["anchord", "anchord.*"]
+namespaces = false

@@ -1,0 +1,20 @@
+defaults:
+  - base_method
+
+name: anchord-no-patches
+tags:
+  - ablation
+
+anchord: null
+anchord_no_patches:
+  height: 720
+  width: 1280
+  huber_delta_slope: 0.012080351671253766
+  huber_delta_unary: 0.010257919265202834
+  mde_cost_weight: 0.5473015374808159
+  sensor_cost_weight: 1.7309678417512746
+  slope_cost_weight: 8.23961314396474
+
+global_affine: null
+sensor_inpainting: null
+depth_anything_v3_metric: null

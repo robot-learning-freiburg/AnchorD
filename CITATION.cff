@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use AnchorD, please cite the paper below."
+title: "AnchorD: Metric Grounding of Monocular Depth Using Factor Graphs"
+type: software
+version: 0.1.0
+license: GPL-3.0-only
+url: "https://anchord.cs.uni-freiburg.de/"
+authors:
+  - family-names: Dorer
+    given-names: Simon
+  - family-names: Büchner
+    given-names: Martin
+  - family-names: Heppert
+    given-names: Nick
+  - family-names: Valada
+    given-names: Abhinav
+preferred-citation:
+  type: conference-paper
+  title: "AnchorD: Metric Grounding of Monocular Depth Using Factor Graphs"
+  authors:
+    - family-names: Dorer
+      given-names: Simon
+    - family-names: Büchner
+      given-names: Martin
+    - family-names: Heppert
+      given-names: Nick
+    - family-names: Valada
+      given-names: Abhinav
+  year: 2026
+  conference:
+    name: "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  doi: "10.48550/arXiv.2605.02667"
+  url: "https://arxiv.org/abs/2605.02667"

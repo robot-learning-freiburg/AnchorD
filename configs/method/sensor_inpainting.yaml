@@ -1,0 +1,16 @@
+defaults:
+  - base_method
+
+name: sensor-inpainting
+tags:
+  - baseline
+
+anchord: null
+anchord_no_patches: null
+global_affine: null
+sensor_inpainting:
+  height: 720
+  width: 1280
+  inpaint_radius: 3
+
+depth_anything_v3_metric: null

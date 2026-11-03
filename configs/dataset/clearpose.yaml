@@ -1,0 +1,9 @@
+defaults:
+  - base_dataset
+
+sprayd: null
+
+clearpose:
+  data_root: ./clearpose
+  test_type: new_background
+  sampled: true

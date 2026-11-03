@@ -1,0 +1,7 @@
+defaults:
+  - base_dataset
+
+sprayd:
+  data_root: ./sprayd
+
+clearpose: null
