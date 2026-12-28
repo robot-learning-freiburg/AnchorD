@@ -1,0 +1,5 @@
+data/
+sprayd/
+clearpose/
+.git/
+**/__pycache__/
